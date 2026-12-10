@@ -35,4 +35,7 @@ class Prodotto{
 		this.quantita=quantita;
 	}
 	
+	public String toString(){
+		return codice + " " + nome + " " + prezzo + " " + quantita + " ";
+	}
 }
